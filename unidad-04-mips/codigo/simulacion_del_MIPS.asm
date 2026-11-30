@@ -14,6 +14,5 @@ add $5, $1, $2	#calcula el siguiente termino
 add $1, $2, $0	#actualiza el valor anterior del anterior al  valor anterior
 add $2, $5, $0	#actualiza el valor anterior al valor nuevo calculado
 sub $3, $3, $4	# decrementamos el contador n
-beq$0, $0, next	#Salto inconcidcional a next
-
-out:
+beq $0, $0, next 	#salto a next
+out: 
